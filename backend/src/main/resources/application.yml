@@ -33,7 +33,7 @@ spring:
 app:
   jwt:
     # Replace this development-only default with a random secret of at least 32 bytes.
-    secret: ${JWT_SECRET:local-development-secret-change-this-before-deploying-123456}
+    secret: b320203685f3f62f34497c4790afeeb83d6c9eeda788692e62743c774a88e5cb
     expiry-minutes: ${JWT_EXPIRY_MINUTES:1440}
   admin:
     email: ${ADMIN_EMAIL:}

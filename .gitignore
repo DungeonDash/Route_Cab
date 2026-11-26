@@ -2,6 +2,7 @@
 **/target/
 *.class
 *.jar
+**/src/main/resources
 
 # Node
 **/node_modules/
