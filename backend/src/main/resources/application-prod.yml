@@ -1,0 +1,31 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
+logging:
+  level:
+    root: INFO
+    com.project.cabbooking: INFO
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiry-minutes: ${JWT_EXPIRY_MINUTES:1440}
+  admin:
+    email: ${ADMIN_EMAIL}
+    password: ${ADMIN_PASSWORD}
+    full-name: ${ADMIN_FULL_NAME:System Administrator}
+    phone: ${ADMIN_PHONE:9999999999}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS}
+  nominatim:
+    user-agent: ${NOMINATIM_USER_AGENT}
